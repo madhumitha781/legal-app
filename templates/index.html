@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legal Text Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='static\css\style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Enter Legal Section Description</h1>
+    <form method="POST" action="/predict">
+        <textarea name="text" rows="10" cols="50" placeholder="Paste legal text here..." required></textarea><br>
+        <button type="submit">Classify</button>
+    </form>
+</div>
+</body>
+</html>
